@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cognifyz Image Gallery</h1>
+    <p>Level 3 - Task 1</p>
+</header>
+
+<div class="gallery">
+
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" onclick="openImage(this.src)">
+
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" onclick="openImage(this.src)">
+
+    <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?w=600" onclick="openImage(this.src)">
+
+    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=600" onclick="openImage(this.src)">
+
+    <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600" onclick="openImage(this.src)">
+
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" onclick="openImage(this.src)">
+
+</div>
+
+<div id="lightbox">
+
+    <span class="close" onclick="closeImage()">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
